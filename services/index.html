@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVICES | Clear Solutions</title>
+    <meta name="description" content="View our service protocols. Headlight restoration, mobile detailing, and complete vehicle protection packages.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nitro: '#0066FF',
+                        nitroDark: '#004ec2',
+                        dark: '#050505',
+                        surface: '#0F0F0F',
+                        surface2: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    backgroundImage: {
+                        'tech-grid': "linear-gradient(to right, #1a1a1a 1px, transparent 1px), linear-gradient(to bottom, #1a1a1a 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: #e5e5e5; }
+        .tech-grid { background-size: 50px 50px; }
+        .precision-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(0,102,255,0.5), transparent); }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-nitro selection:text-white">
+
+    <!-- NAV -->
+    <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-dark/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-2 group">
+                <div class="w-2 h-8 bg-nitro transform skew-x-[-10deg] group-hover:bg-white transition-colors"></div>
+                <span class="font-black text-xl tracking-tighter uppercase italic text-white">Clear<span class="text-nitro group-hover:text-white transition-colors">Solutions</span></span>
+            </a>
+            
+            <div class="hidden md:flex gap-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
+                <a href="../index.html" class="hover:text-nitro transition-colors">Home</a>
+                <a href="index.html" class="text-white hover:text-nitro transition-colors">Services</a>
+                <a href="../about/index.html" class="hover:text-nitro transition-colors">About</a>
+                <a href="../contact/index.html" class="hover:text-nitro transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:6195307568" class="hidden md:block font-mono text-xs text-white/60 hover:text-white transition-colors">619-530-7568</a>
+                <a href="../contact/index.html" class="bg-nitro hover:bg-nitroDark text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest rounded-sm transition-all shadow-[0_0_20px_rgba(0,102,255,0.3)]">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="pt-40 pb-20 tech-grid relative border-b border-white/5">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-transparent to-dark pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <span class="text-nitro font-mono text-xs uppercase tracking-[0.2em] mb-4 block">Our Expertise</span>
+            <h1 class="text-5xl md:text-7xl font-black italic uppercase tracking-tighter text-white mb-6">Restoration Services</h1>
+            <p class="text-white/50 text-lg max-w-2xl mx-auto">High-precision treatments for your vehicle's exterior. No shortcuts. No fillers.</p>
+        </div>
+    </header>
+
+    <!-- SERVICE 1 -->
+    <section class="py-24 bg-dark relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1 space-y-8">
+                    <div class="flex items-start justify-between border-b border-white/10 pb-6">
+                        <h2 class="text-4xl font-black uppercase italic tracking-tighter text-white">Headlight <br/> Restoration</h2>
+                        <span class="text-3xl font-black text-nitro italic">$40</span>
+                    </div>
+                    
+                    <p class="text-white/60 leading-relaxed">
+                        Our flagship service. We strip away yellowing oxidation, polish the lens to optical clarity, and apply a heavy-duty ceramic UV coating to prevent future fading.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="bg-surface p-4 border-l-2 border-nitro">
+                            <h4 class="font-bold text-white text-sm uppercase mb-1">Step 1: Chemical Stripping</h4>
+                            <p class="text-xs text-white/40">Removal of dead plastic and oxidation layer.</p>
+                        </div>
+                        <div class="bg-surface p-4 border-l-2 border-nitro">
+                            <h4 class="font-bold text-white text-sm uppercase mb-1">Step 2: Optical Polishing</h4>
+                            <p class="text-xs text-white/40">Refining the surface for maximum light transmission.</p>
+                        </div>
+                        <div class="bg-surface p-4 border-l-2 border-nitro">
+                            <h4 class="font-bold text-white text-sm uppercase mb-1">Step 3: Ceramic Seal</h4>
+                            <p class="text-xs text-white/40">Long-term UV protection (12-month guarantee).</p>
+                        </div>
+                    </div>
+
+                    <a href="../contact/index.html" class="inline-block bg-white text-black hover:bg-nitro hover:text-white px-8 py-3 text-xs font-black uppercase tracking-widest transition-all mt-4">
+                        Schedule Restoration
+                    </a>
+                </div>
+                <div class="order-1 lg:order-2 relative">
+                    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="Headlight Restoration" class="rounded-sm shadow-2xl grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="absolute -bottom-6 -right-6 bg-nitro text-white p-6 hidden md:block">
+                        <p class="font-black text-2xl italic">15 MINS</p>
+                        <p class="font-mono text-[10px] uppercase tracking-widest opacity-80">Turnaround Time</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE 2 -->
+    <section class="py-24 bg-surface border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1593444209167-129733ee8429?auto=format&fit=crop&w=800&q=80" alt="Detailing" class="rounded-sm shadow-2xl grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+                <div class="space-y-8">
+                    <div class="flex items-start justify-between border-b border-white/10 pb-6">
+                        <h2 class="text-4xl font-black uppercase italic tracking-tighter text-white">Mobile <br/> Detailing</h2>
+                        <span class="text-xl font-bold text-nitro italic font-mono">QUOTE</span>
+                    </div>
+                    
+                    <p class="text-white/60 leading-relaxed">
+                        We bring the detailing shop to your driveway. Water, power, and premium products included. From maintenance washes to paint correction.
+                    </p>
+
+                    <ul class="space-y-3 font-mono text-sm text-white/70">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-nitro"></i> Foam Cannon Pre-Soak</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-nitro"></i> Two-Bucket Hand Wash</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-nitro"></i> Interior Steam Cleaning</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-nitro"></i> Leather Conditioning</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check text-nitro"></i> Wheel & Tire Dressing</li>
+                    </ul>
+
+                    <a href="../contact/index.html" class="inline-block border border-white/20 hover:border-nitro hover:text-nitro text-white px-8 py-3 text-xs font-black uppercase tracking-widest transition-all mt-4">
+                        Request Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 bg-dark">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="text-3xl font-black uppercase italic tracking-tighter text-white mb-12 text-center">Frequently Asked Questions</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-surface p-6 border border-white/5">
+                    <h3 class="font-bold text-white text-lg mb-2">How long does the restoration last?</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">We guarantee our work for 1 year. In typical California conditions, our ceramic coating keeps lenses clear for 18-24 months.</p>
+                </div>
+                <div class="bg-surface p-6 border border-white/5">
+                    <h3 class="font-bold text-white text-lg mb-2">Do you need access to water or power?</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">For headlight restoration, we are fully self-sufficient. For full detailing packages, we may require access to a water spigot depending on the job size.</p>
+                </div>
+                <div class="bg-surface p-6 border border-white/5">
+                    <h3 class="font-bold text-white text-lg mb-2">What areas do you serve?</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">We cover all of San Diego County. A small travel fee may apply for locations beyond 20 miles of downtown San Diego.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-nitro text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-black italic uppercase tracking-tighter mb-6">Ready to upgrade?</h2>
+            <a href="../contact/index.html" class="inline-block bg-black text-white hover:bg-white hover:text-black px-10 py-4 text-sm font-black uppercase tracking-widest transition-all shadow-xl">
+                Start Booking
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10 py-10 text-center">
+        <p class="text-[10px] font-mono uppercase tracking-widest text-white/20">&copy; 2024 Clear Solutions.</p>
+    </footer>
+
+</body>
+</html>

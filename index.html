@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLEAR SOLUTIONS | Precision Headlight Restoration</title>
+    <meta name="description" content="San Diego's elite mobile headlight restoration. $40. 15 Minutes. 1-Year Guarantee. Precision treatment for high-performance clarity.">
+    
+    <!-- STYLE IMPORTS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nitro: '#0066FF',
+                        nitroDark: '#004ec2',
+                        dark: '#050505',
+                        surface: '#0F0F0F',
+                        surface2: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    backgroundImage: {
+                        'tech-grid': "linear-gradient(to right, #1a1a1a 1px, transparent 1px), linear-gradient(to bottom, #1a1a1a 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: #e5e5e5; }
+        .tech-grid { background-size: 50px 50px; }
+        .glow-border {
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+        .glow-border:hover {
+            border-color: rgba(0, 102, 255, 0.5);
+            box-shadow: 0 0 30px rgba(0, 102, 255, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(0, 102, 255, 0.4);
+        }
+        .precision-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0,102,255,0.5), transparent);
+        }
+        input, select, textarea {
+            transition: all 0.2s ease;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #0066FF;
+            box-shadow: 0 0 0 1px #0066FF;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-nitro selection:text-white">
+
+    <!-- NAV -->
+    <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-dark/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-2 h-8 bg-nitro transform skew-x-[-10deg] group-hover:bg-white transition-colors"></div>
+                <span class="font-black text-xl tracking-tighter uppercase italic text-white">Clear<span class="text-nitro group-hover:text-white transition-colors">Solutions</span></span>
+            </a>
+            
+            <div class="hidden md:flex gap-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
+                <a href="index.html" class="text-white hover:text-nitro transition-colors">Home</a>
+                <a href="services/index.html" class="hover:text-nitro transition-colors">Services</a>
+                <a href="about/index.html" class="hover:text-nitro transition-colors">About</a>
+                <a href="contact/index.html" class="hover:text-nitro transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:6195307568" class="hidden md:block font-mono text-xs text-white/60 hover:text-white transition-colors">
+                    619-530-7568
+                </a>
+                <a href="contact/index.html" class="bg-nitro hover:bg-nitroDark text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest rounded-sm transition-all shadow-[0_0_20px_rgba(0,102,255,0.3)] hover:shadow-[0_0_30px_rgba(0,102,255,0.5)]">
+                    Get Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main class="relative pt-40 pb-20 lg:pt-48 lg:pb-32 tech-grid">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-transparent to-dark pointer-events-none"></div>
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1920&q=80" alt="Luxury Car Detail" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-dark/90"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-16 lg:gap-8 items-start">
+                
+                <!-- CONTENT LEFT -->
+                <div class="lg:col-span-7 space-y-8 pt-4">
+                    <div class="inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-widest text-nitro bg-nitro/5 border border-nitro/20 px-3 py-1.5 rounded">
+                        <span class="w-1.5 h-1.5 bg-nitro rounded-full animate-pulse"></span>
+                        Mobile Service: San Diego, CA
+                    </div>
+                    
+                    <h1 class="text-6xl md:text-8xl font-black italic uppercase tracking-tighter leading-[0.9] text-white">
+                        Restore Your <br/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50" style="-webkit-text-stroke: 1px rgba(255,255,255,0.1);">Clarity.</span>
+                    </h1>
+                    
+                    <p class="text-white/50 text-lg md:text-xl max-w-xl font-medium leading-relaxed">
+                        Precision headlight restoration by <span class="text-white font-bold">Oscar</span>. 
+                        We don't just clean—we engineer clarity. <br/>
+                        <span class="text-nitro font-bold font-mono text-base mt-2 block">> $40 FLAT. 15 MINUTES. 1-YEAR GUARANTEE.</span>
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 pt-6">
+                        <a href="services/index.html" class="group border border-white/20 hover:border-nitro bg-surface hover:bg-nitro/5 px-8 py-4 text-xs font-mono uppercase tracking-[0.2em] transition-all flex items-center gap-3">
+                            View Services <i class="fa-solid fa-arrow-right text-nitro group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <div class="flex items-center gap-4">
+                            <div class="flex -space-x-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" class="w-10 h-10 rounded-full border-2 border-dark grayscale opacity-70" alt="Client">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" class="w-10 h-10 rounded-full border-2 border-dark grayscale opacity-70" alt="Client">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" class="w-10 h-10 rounded-full border-2 border-dark grayscale opacity-70" alt="Client">
+                            </div>
+                            <span class="text-[10px] font-mono uppercase tracking-widest text-white/30">
+                                500+ Vehicles <br/> Restored
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LEAD CAPTURE FORM -->
+                <div class="lg:col-span-5 relative">
+                    <div class="bg-surface border border-white/10 p-8 rounded-sm relative overflow-hidden group shadow-2xl shadow-black/50">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-nitro/10 -mr-32 -mt-32 rounded-full blur-[80px]"></div>
+                        
+                        <div class="relative z-10 space-y-6">
+                            <div>
+                                <h3 class="text-xl font-black italic uppercase tracking-tighter text-white">Priority Booking</h3>
+                                <p class="text-white/40 text-xs font-mono uppercase mt-1">Get a response in &lt; 20 Mins</p>
+                            </div>
+                            
+                            <form action="#" class="space-y-4">
+                                <div>
+                                    <input type="text" placeholder="Full Name" class="w-full bg-dark border border-white/10 px-4 py-3.5 text-sm text-white placeholder-white/20 focus:border-nitro transition-colors font-mono" required>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <input type="tel" placeholder="Phone" class="w-full bg-dark border border-white/10 px-4 py-3.5 text-sm text-white placeholder-white/20 focus:border-nitro transition-colors font-mono" required>
+                                    <input type="text" placeholder="Car Model" class="w-full bg-dark border border-white/10 px-4 py-3.5 text-sm text-white placeholder-white/20 focus:border-nitro transition-colors font-mono" required>
+                                </div>
+                                <div>
+                                    <select class="w-full bg-dark border border-white/10 px-4 py-3.5 text-sm text-white/80 focus:border-nitro transition-colors font-mono appearance-none rounded-none">
+                                        <option value="" disabled selected>Select Service...</option>
+                                        <option value="restore">Headlight Restoration ($40)</option>
+                                        <option value="detail">Full Mobile Detail (Quote)</option>
+                                        <option value="both">The Works (Restore + Detail)</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="w-full bg-nitro hover:bg-blue-600 text-white py-4 font-black uppercase italic tracking-widest text-sm transition-all shadow-lg hover:shadow-nitro/25">
+                                    Request Quote
+                                </button>
+                                <p class="text-center text-[10px] text-white/20 uppercase font-mono tracking-widest">
+                                    <i class="fa-solid fa-lock mr-1"></i> No Spam • Direct to Oscar
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="precision-line"></div>
+
+    <!-- SERVICES SNAPSHOT -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <span class="text-nitro font-mono text-xs uppercase tracking-[0.2em] mb-2 block">Our Expertise</span>
+                    <h2 class="text-4xl md:text-5xl font-black italic uppercase tracking-tighter text-white">Service Menu</h2>
+                </div>
+                <a href="services/index.html" class="hidden md:inline-block text-xs font-mono uppercase tracking-widest text-white/50 hover:text-white transition-colors border-b border-white/10 pb-1 hover:border-nitro">
+                    View Full Menu
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <a href="services/index.html" class="group relative bg-dark border border-white/5 hover:border-nitro/50 p-0 transition-all hover:-translate-y-1 overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-50 group-hover:opacity-80 transition-opacity grayscale group-hover:grayscale-0" alt="Headlight">
+                    </div>
+                    <div class="p-8 relative">
+                         <div class="absolute top-0 right-0 p-4 -mt-12 text-white/20 group-hover:text-nitro transition-colors text-2xl">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase tracking-tight mb-2 group-hover:text-nitro transition-colors">Vision Restore</h3>
+                        <p class="text-white/40 text-sm leading-relaxed mb-6 min-h-[40px]">
+                            Removal of oxidation and UV damage. Restoration of factory optical clarity.
+                        </p>
+                        <ul class="space-y-2 mb-8 border-t border-white/5 pt-6">
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">01</span> Ceramic Sealant
+                            </li>
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">02</span> 15 Minute Turnaround
+                            </li>
+                        </ul>
+                        <span class="inline-block text-[10px] font-mono uppercase tracking-[0.2em] bg-white/5 px-3 py-1 rounded text-white/50 group-hover:bg-nitro group-hover:text-white transition-colors">
+                            $40.00 Flat
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="services/index.html" class="group relative bg-dark border border-white/5 hover:border-nitro/50 p-0 transition-all hover:-translate-y-1 overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-50 group-hover:opacity-80 transition-opacity grayscale group-hover:grayscale-0" alt="Detailing">
+                    </div>
+                    <div class="p-8 relative">
+                        <div class="absolute top-0 right-0 p-4 -mt-12 text-white/20 group-hover:text-nitro transition-colors text-2xl">
+                            <i class="fa-solid fa-spray-can-sparkles"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase tracking-tight mb-2 group-hover:text-nitro transition-colors">Mobile Detail</h3>
+                        <p class="text-white/40 text-sm leading-relaxed mb-6 min-h-[40px]">
+                            Full exterior wash and interior deep clean at your location.
+                        </p>
+                        <ul class="space-y-2 mb-8 border-t border-white/5 pt-6">
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">01</span> Foam Cannon Pre-Soak
+                            </li>
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">02</span> Interior Steam Clean
+                            </li>
+                        </ul>
+                        <span class="inline-block text-[10px] font-mono uppercase tracking-[0.2em] bg-white/5 px-3 py-1 rounded text-white/50 group-hover:bg-nitro group-hover:text-white transition-colors">
+                            Custom Quote
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="services/index.html" class="group relative bg-dark border border-white/5 hover:border-nitro/50 p-0 transition-all hover:-translate-y-1 overflow-hidden">
+                     <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-50 group-hover:opacity-80 transition-opacity grayscale group-hover:grayscale-0" alt="Supercar">
+                    </div>
+                    <div class="p-8 relative">
+                         <div class="absolute top-0 right-0 p-4 -mt-12 text-white/20 group-hover:text-nitro transition-colors text-2xl">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase tracking-tight mb-2 group-hover:text-nitro transition-colors">The Works</h3>
+                        <p class="text-white/40 text-sm leading-relaxed mb-6 min-h-[40px]">
+                            Complete restoration and detailing package. Total vehicle reset.
+                        </p>
+                        <ul class="space-y-2 mb-8 border-t border-white/5 pt-6">
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">01</span> Priority Scheduling
+                            </li>
+                            <li class="flex items-center gap-3 text-xs font-mono text-white/60">
+                                <span class="text-nitro">02</span> Paint Protection
+                            </li>
+                        </ul>
+                        <span class="inline-block text-[10px] font-mono uppercase tracking-[0.2em] bg-white/5 px-3 py-1 rounded text-white/50 group-hover:bg-nitro group-hover:text-white transition-colors">
+                            Bundle & Save
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-24 bg-dark border-t border-white/5 relative overflow-hidden">
+        <div class="absolute inset-0 tech-grid opacity-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-5xl font-black uppercase italic tracking-tighter">
+                        Why We <span class="text-nitro">Dominate.</span>
+                    </h2>
+                    <p class="text-white/50 text-lg leading-relaxed">
+                        Most "detailers" use off-the-shelf kits that fade in 3 weeks. 
+                        We use a proprietary multi-stage chemical process that physically removes the oxidized layer and reseals the lens with industrial UV blockers.
+                    </p>
+                    
+                    <div class="space-y-6 pt-4">
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 flex-shrink-0 bg-nitro/10 border border-nitro/20 flex items-center justify-center text-nitro">
+                                <i class="fa-solid fa-stopwatch text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase tracking-wide text-white mb-1">Rapid Service</h4>
+                                <p class="text-sm text-white/40 max-w-sm">We come to your home or office. Complete job done in under 20 minutes per vehicle.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 flex-shrink-0 bg-nitro/10 border border-nitro/20 flex items-center justify-center text-nitro">
+                                <i class="fa-solid fa-shield-halved text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase tracking-wide text-white mb-1">Ironclad Warranty</h4>
+                                <p class="text-sm text-white/40 max-w-sm">If it fades within 12 months, we fix it for free. No questions asked.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 flex-shrink-0 bg-nitro/10 border border-nitro/20 flex items-center justify-center text-nitro">
+                                <i class="fa-solid fa-wallet text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold uppercase tracking-wide text-white mb-1">Honest Pricing</h4>
+                                <p class="text-sm text-white/40 max-w-sm">$40 Flat. No upcharges for "severe" oxidation. No hidden fees.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-nitro blur-[100px] opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80" alt="Headlight Detail" class="relative z-10 w-full rounded-sm border border-white/10 grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-surface border border-white/10 p-6 shadow-xl z-20 hidden md:block">
+                        <p class="font-mono text-3xl font-black text-white italic">"Better than new."</p>
+                        <div class="flex gap-1 text-nitro text-xs mt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-24 bg-surface border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-center text-3xl font-black uppercase italic tracking-tighter mb-16">Verified Reviews</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-dark p-8 border border-white/5 hover:border-nitro/30 transition-colors">
+                    <div class="flex gap-1 text-nitro text-xs mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-white/60 text-sm leading-relaxed mb-6">"I was about to buy new headlights for $400. Oscar fixed them in 15 minutes for $40. Absolutely insane results."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center font-bold text-xs text-white">JD</div>
+                        <div>
+                            <p class="text-xs font-bold text-white uppercase">John D.</p>
+                            <p class="text-[10px] text-white/30 font-mono uppercase">Toyota Tacoma</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-dark p-8 border border-white/5 hover:border-nitro/30 transition-colors">
+                    <div class="flex gap-1 text-nitro text-xs mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-white/60 text-sm leading-relaxed mb-6">"Professional, on time, and the car looks brand new. The mobile service is a game changer for my schedule."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center font-bold text-xs text-white">SM</div>
+                        <div>
+                            <p class="text-xs font-bold text-white uppercase">Sarah M.</p>
+                            <p class="text-[10px] text-white/30 font-mono uppercase">Honda Civic</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-dark p-8 border border-white/5 hover:border-nitro/30 transition-colors">
+                    <div class="flex gap-1 text-nitro text-xs mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-white/60 text-sm leading-relaxed mb-6">"Oscar is a magician. My headlights were yellow and cloudy. Now they are crystal clear. Highly recommend."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center font-bold text-xs text-white">MR</div>
+                        <div>
+                            <p class="text-xs font-bold text-white uppercase">Mike R.</p>
+                            <p class="text-[10px] text-white/30 font-mono uppercase">BMW 328i</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-nitro/90 z-0"></div>
+        <div class="absolute inset-0 tech-grid opacity-30 mix-blend-overlay z-0"></div>
+        
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-5xl md:text-7xl font-black italic uppercase tracking-tighter text-white mb-6">
+                Don't Drive <br/> In The Dark.
+            </h2>
+            <p class="text-white/80 text-lg font-medium mb-10 max-w-xl mx-auto">
+                Safety and aesthetics restored in minutes. <br/>
+                Serving San Diego County.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact/index.html" class="bg-white text-nitro hover:bg-gray-100 px-10 py-4 text-sm font-black uppercase tracking-widest transition-all shadow-xl hover:scale-105">
+                    Schedule Now
+                </a>
+                <a href="tel:6195307568" class="border border-white/30 hover:bg-white/10 text-white px-10 py-4 text-sm font-black uppercase tracking-widest transition-all">
+                    Call 619-530-7568
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="block font-black text-2xl tracking-tighter uppercase italic text-white mb-6">Clear<span class="text-nitro">Solutions</span></a>
+                    <p class="text-white/40 text-sm max-w-sm mb-6">
+                        San Diego's premier mobile restoration unit. We bring professional grade clarity to your driveway.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 border border-white/10 flex items-center justify-center text-white/60 hover:text-white hover:border-nitro hover:bg-nitro/10 transition-all rounded-full">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 border border-white/10 flex items-center justify-center text-white/60 hover:text-white hover:border-nitro hover:bg-nitro/10 transition-all rounded-full">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-mono text-xs uppercase tracking-widest text-white/50 mb-6">Navigation</h4>
+                    <ul class="space-y-4 text-sm font-medium">
+                        <li><a href="index.html" class="text-white hover:text-nitro transition-colors">Home</a></li>
+                        <li><a href="services/index.html" class="text-white hover:text-nitro transition-colors">Services</a></li>
+                        <li><a href="about/index.html" class="text-white hover:text-nitro transition-colors">About Oscar</a></li>
+                        <li><a href="contact/index.html" class="text-white hover:text-nitro transition-colors">Book Now</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-mono text-xs uppercase tracking-widest text-white/50 mb-6">Contact</h4>
+                    <ul class="space-y-4 text-sm text-white/60">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-nitro"></i>
+                            San Diego, CA <br/> & Surrounding Areas
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-nitro"></i>
+                            <a href="tel:6195307568" class="hover:text-white transition-colors">619-530-7568</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-nitro"></i>
+                            <a href="mailto:oscar@clearsolutions.com" class="hover:text-white transition-colors">oscar@clearsolutions.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-mono uppercase tracking-widest text-white/20">
+                <p>&copy; 2024 Clear Solutions. All Rights Reserved.</p>
+                <p>Designed by Lovoson Media</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

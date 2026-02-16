@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT | Clear Solutions</title>
+    <meta name="description" content="Contact Clear Solutions. Schedule your precision headlight restoration or detailing service in San Diego.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nitro: '#0066FF',
+                        dark: '#050505',
+                        surface: '#0F0F0F',
+                        surface2: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    backgroundImage: {
+                        'tech-grid': "linear-gradient(to right, #1a1a1a 1px, transparent 1px), linear-gradient(to bottom, #1a1a1a 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: #e5e5e5; }
+        .tech-grid { background-size: 50px 50px; }
+        input, textarea, select { transition: all 0.2s; }
+        input:focus, textarea:focus, select:focus { border-color: #0066FF; outline: none; }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-nitro selection:text-white">
+
+    <!-- NAV -->
+    <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-dark/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-2 group">
+                <div class="w-2 h-8 bg-nitro transform skew-x-[-10deg] group-hover:bg-white transition-colors"></div>
+                <span class="font-black text-xl tracking-tighter uppercase italic text-white">Clear<span class="text-nitro group-hover:text-white transition-colors">Solutions</span></span>
+            </a>
+            
+            <div class="hidden md:flex gap-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
+                <a href="../index.html" class="hover:text-nitro transition-colors">Home</a>
+                <a href="../services/index.html" class="hover:text-nitro transition-colors">Services</a>
+                <a href="../about/index.html" class="hover:text-nitro transition-colors">About</a>
+                <a href="index.html" class="text-white hover:text-nitro transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:6195307568" class="hidden md:block font-mono text-xs text-white/60 hover:text-white transition-colors">619-530-7568</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <main class="pt-40 pb-24 tech-grid min-h-screen relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-transparent to-dark pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-nitro font-mono text-xs uppercase tracking-[0.2em] mb-4 block">Get In Touch</span>
+                <h1 class="text-5xl md:text-7xl font-black italic uppercase tracking-tighter text-white mb-6">Book Appointment</h1>
+                <p class="text-white/50 text-lg">Send us your details. We'll come to your location.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- CONTACT INFO -->
+                <div class="col-span-1 space-y-8">
+                    <div class="bg-surface p-8 border border-white/5">
+                        <h3 class="text-white font-bold uppercase tracking-wide mb-6">Direct Line</h3>
+                        <ul class="space-y-6">
+                            <li>
+                                <span class="text-[10px] font-mono uppercase text-white/30 block mb-1">Phone</span>
+                                <a href="tel:6195307568" class="text-xl text-white font-bold hover:text-nitro transition-colors">619-530-7568</a>
+                            </li>
+                            <li>
+                                <span class="text-[10px] font-mono uppercase text-white/30 block mb-1">Email</span>
+                                <a href="mailto:oscar@clearsolutions.com" class="text-lg text-white hover:text-nitro transition-colors">oscar@clearsolutions.com</a>
+                            </li>
+                            <li>
+                                <span class="text-[10px] font-mono uppercase text-white/30 block mb-1">Service Area</span>
+                                <p class="text-white/60 text-sm">San Diego, CA<br>Mobile Service</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- FORM -->
+                <div class="md:col-span-2">
+                    <form action="#" class="bg-surface border border-white/5 p-8 md:p-10 space-y-6 shadow-2xl">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-[10px] font-mono uppercase tracking-widest text-white/40 mb-2">Name</label>
+                                <input type="text" class="w-full bg-dark border border-white/10 p-4 text-white text-sm focus:border-nitro" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-mono uppercase tracking-widest text-white/40 mb-2">Phone</label>
+                                <input type="tel" class="w-full bg-dark border border-white/10 p-4 text-white text-sm focus:border-nitro" placeholder="(619) 000-0000">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-mono uppercase tracking-widest text-white/40 mb-2">Vehicle</label>
+                            <input type="text" class="w-full bg-dark border border-white/10 p-4 text-white text-sm focus:border-nitro" placeholder="Year Make Model">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-mono uppercase tracking-widest text-white/40 mb-2">Service Request</label>
+                            <select class="w-full bg-dark border border-white/10 p-4 text-white text-sm focus:border-nitro">
+                                <option>Headlight Restoration ($40)</option>
+                                <option>Mobile Detail (Quote)</option>
+                                <option>The Works</option>
+                                <option>Other Inquiry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-mono uppercase tracking-widest text-white/40 mb-2">Notes</label>
+                            <textarea rows="4" class="w-full bg-dark border border-white/10 p-4 text-white text-sm focus:border-nitro" placeholder="Any specific issues..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-nitro hover:bg-white hover:text-black text-white py-4 font-black uppercase italic tracking-widest transition-all">
+                            Send Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10 py-10 text-center">
+        <p class="text-[10px] font-mono uppercase tracking-widest text-white/20">&copy; 2024 Clear Solutions.</p>
+    </footer>
+
+</body>
+</html>

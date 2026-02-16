@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABOUT | Clear Solutions</title>
+    <meta name="description" content="Meet Oscar, the specialist behind Clear Solutions. Precision automotive restoration in San Diego.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nitro: '#0066FF',
+                        dark: '#050505',
+                        surface: '#0F0F0F',
+                        surface2: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    backgroundImage: {
+                        'tech-grid': "linear-gradient(to right, #1a1a1a 1px, transparent 1px), linear-gradient(to bottom, #1a1a1a 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: #e5e5e5; }
+        .tech-grid { background-size: 50px 50px; }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-nitro selection:text-white">
+
+    <!-- NAV -->
+    <nav class="fixed w-full z-50 top-0 border-b border-white/5 bg-dark/80 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="../index.html" class="flex items-center gap-2 group">
+                <div class="w-2 h-8 bg-nitro transform skew-x-[-10deg] group-hover:bg-white transition-colors"></div>
+                <span class="font-black text-xl tracking-tighter uppercase italic text-white">Clear<span class="text-nitro group-hover:text-white transition-colors">Solutions</span></span>
+            </a>
+            
+            <div class="hidden md:flex gap-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
+                <a href="../index.html" class="hover:text-nitro transition-colors">Home</a>
+                <a href="../services/index.html" class="hover:text-nitro transition-colors">Services</a>
+                <a href="index.html" class="text-white hover:text-nitro transition-colors">About</a>
+                <a href="../contact/index.html" class="hover:text-nitro transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="tel:6195307568" class="hidden md:block font-mono text-xs text-white/60 hover:text-white transition-colors">619-530-7568</a>
+                <a href="../contact/index.html" class="bg-nitro hover:bg-blue-600 text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest rounded-sm transition-all shadow-[0_0_20px_rgba(0,102,255,0.3)]">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="pt-40 pb-20 tech-grid relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-transparent to-dark pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-nitro font-mono text-xs uppercase tracking-[0.2em] mb-4 block">The Specialist</span>
+                <h1 class="text-5xl md:text-7xl font-black italic uppercase tracking-tighter text-white mb-8">Meet Oscar.</h1>
+                <p class="text-white/60 text-lg leading-relaxed mb-8">
+                    "I founded Clear Solutions with a simple premise: <strong class="text-white">Nobody wants to wait at a shop for hours.</strong>"
+                </p>
+                <p class="text-white/60 text-lg leading-relaxed">
+                    I treat every vehicle like a precision instrument. I don't use hacks, I don't skip steps, and I don't leave until the clarity is restored to factory standards.
+                </p>
+                <div class="flex gap-12 pt-8">
+                    <div>
+                        <span class="block text-3xl font-black text-white">5+</span>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-white/40">Years Experience</span>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-black text-white">500+</span>
+                        <span class="text-[10px] font-mono uppercase tracking-widest text-white/40">Jobs Completed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-nitro/20 translate-x-4 translate-y-4"></div>
+                <img src="https://images.unsplash.com/photo-1621251392687-9b213c41544a?auto=format&fit=crop&w=1000&q=80" alt="Oscar Working" class="relative z-10 grayscale hover:grayscale-0 transition-all duration-700 w-full h-auto object-cover rounded-sm">
+            </div>
+        </div>
+    </header>
+
+    <!-- VALUES -->
+    <section class="py-24 bg-surface border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-black uppercase italic tracking-tighter text-white mb-12">Core Philosophy</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-dark p-8 border-l-2 border-nitro">
+                    <h3 class="font-bold text-white uppercase tracking-wide mb-4">Precision</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">We measure success in millimeters and clarity. Good enough is not enough.</p>
+                </div>
+                <div class="bg-dark p-8 border-l-2 border-white/20">
+                    <h3 class="font-bold text-white uppercase tracking-wide mb-4">Transparency</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">No hidden fees. No upselling unnecessary services. You pay for results.</p>
+                </div>
+                <div class="bg-dark p-8 border-l-2 border-white/20">
+                    <h3 class="font-bold text-white uppercase tracking-wide mb-4">Reliability</h3>
+                    <p class="text-white/50 text-sm leading-relaxed">We show up on time. We communicate clearly. We respect your property.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-white/10 py-10 text-center">
+        <p class="text-[10px] font-mono uppercase tracking-widest text-white/20">&copy; 2024 Clear Solutions.</p>
+    </footer>
+
+</body>
+</html>
